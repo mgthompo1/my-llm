@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# Training artifacts — keep config/code, not weights or data
+checkpoints/*.pt
+checkpoints/*.log
+checkpoints/baseline-v0/
+
+# Prepared data bins (regenerate with prepare_data.py)
+data/train.bin
+data/val.bin
+
+# Keep raw text inputs committed so the repo is reproducible
+!data/*.txt
